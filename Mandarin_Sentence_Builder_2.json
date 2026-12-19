@@ -1,0 +1,148 @@
+{
+  "type": "flashcard",
+  "version": 1,
+  "exported_at": "2026-12-19T13:00:00.000Z",
+  "deck_name": "Mandarin_First_Grade_Sentence_Builders_2",
+  "cards": [
+    {
+      "front": "们",
+      "back": "# 们\n\n**men**\n\n**Plural marker for people**\n\nAdd 们 after a pronoun to make it plural: 我们 = we, 你们 = you all, 他们 = they. Use it for people only, never for things.\n\n**Example:** 我们爱妈妈。 — *Wǒ men ài mā ma.* — We love Mom.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I (我们 = we)\n- 爱 (ài) = to love\n- 妈妈 (mā ma) = mom",
+      "difficulty": "easy",
+      "nickname": "men",
+      "hint": "亻(person) + 门 (mén, door) for the sound: 们 turns people into a group"
+    },
+    {
+      "front": "她",
+      "back": "# 她\n\n**tā**\n\n**She / her**\n\nSounds exactly like 他 (he). Only the left side changes: 女 = woman. Add [们](card:men) for a group: 她们 = they (all girls or women).\n\n**Example:** 她是我妈妈。 — *Tā shì wǒ mā ma.* — She is my mom.\n\n**New characters in this sentence:**\n\n- 是 (shì) = to be\n- 我 (wǒ) = I / my\n- 妈妈 (mā ma) = mom",
+      "difficulty": "easy",
+      "nickname": "she",
+      "hint": "女 (woman) on the left = she. 亻(person) = he. Both are said tā"
+    },
+    {
+      "front": "爸",
+      "back": "# 爸\n\n**bà**\n\n**Dad / father**\n\nUsually doubled: 爸爸 (bà ba), just like 妈妈. Top 父 means father; bottom 巴 (bā) gives the sound.\n\n**Example:** 爸爸爱我们。 — *Bà ba ài wǒ men.* — Dad loves us.\n\n**New characters in this sentence:**\n\n- 爱 (ài) = to love\n- 我 (wǒ) = I / me\n- [们](card:men) (men) = plural marker (我们 = us)",
+      "difficulty": "easy",
+      "nickname": "dad",
+      "hint": "父 (father) sits on top of 巴 (bā, the sound) = 爸"
+    },
+    {
+      "front": "家",
+      "back": "# 家\n\n**jiā**\n\n**Home / family**\n\n我家 = my home or my family. With home and family words, 的 is usually dropped: 我家, 我妈妈.\n\n**Example:** 我家很大。 — *Wǒ jiā hěn dà.* — My home is big.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I / my\n- 很 (hěn) = very\n- 大 (dà) = big",
+      "difficulty": "easy",
+      "nickname": "jia",
+      "hint": "宀 (roof) over 豕 (pig): long ago, a pig under your roof meant a home"
+    },
+    {
+      "front": "猫",
+      "back": "# 猫\n\n**māo**\n\n**Cat**\n\nLeft 犭 is the animal radical, the same one in 狗 (dog). Say it out loud: māo sounds like 'meow'! Animals use the measure word 只: 一只猫 = one cat.\n\n**Example:** 她有小猫吗？ — *Tā yǒu xiǎo māo ma?* — Does she have a kitten?\n\n**New characters in this sentence:**\n\n- [她](card:she) (tā) = she\n- 有 (yǒu) = to have\n- 小 (xiǎo) = small (小猫 = kitten)\n- 吗 (ma) = yes/no question particle",
+      "difficulty": "easy",
+      "nickname": "mao",
+      "hint": "犭 = animal radical, just like 狗. And māo sounds like 'meow'"
+    },
+    {
+      "front": "这",
+      "back": "# 这\n\n**zhè**\n\n**This**\n\nFor things close to you. Pattern: 这是 + noun = 'This is …'. 这个 (zhè ge) = this one. Opposite: [那](card:na) (that).\n\n**Example:** 这是我的猫。 — *Zhè shì wǒ de māo.* — This is my cat.\n\n**New characters in this sentence:**\n\n- 是 (shì) = to be\n- 我 (wǒ) = I / my\n- 的 (de) = 's (possessive)\n- [猫](card:mao) (māo) = cat",
+      "difficulty": "easy",
+      "nickname": "zhe",
+      "hint": "这 = this, right here. 那 = that, over there"
+    },
+    {
+      "front": "那",
+      "back": "# 那\n\n**nà**\n\n**That**\n\nFor things farther away. Works just like [这](card:zhe): 那是 + noun = 'That is …'. 那个 (nà ge) = that one.\n\n**Example:** 那是你的狗吗？ — *Nà shì nǐ de gǒu ma?* — Is that your dog?\n\n**New characters in this sentence:**\n\n- 是 (shì) = to be\n- 你 (nǐ) = you\n- 的 (de) = 's (你的 = your)\n- 狗 (gǒu) = dog\n- 吗 (ma) = yes/no question particle",
+      "difficulty": "easy",
+      "nickname": "na",
+      "hint": "Point far away and say 那 (that). Point close and say 这 (this)"
+    },
+    {
+      "front": "一",
+      "back": "# 一\n\n**yī**\n\n**One**\n\nOne stroke = one. Said yī when counting, but its tone changes like 不: yí before a 4th tone (一个 yí gè), yì before the other tones (一只 yì zhī). The character never changes.\n\n**Example:** 我家有一只猫。 — *Wǒ jiā yǒu yì zhī māo.* — My family has a cat.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I / my\n- [家](card:jia) (jiā) = home / family\n- 有 (yǒu) = to have\n- 只 (zhī) = measure word for animals\n- [猫](card:mao) (māo) = cat",
+      "difficulty": "easy",
+      "nickname": "yi",
+      "hint": "One flat stroke = one. Its tone shifts like 不: yí gè, yì zhī"
+    },
+    {
+      "front": "个",
+      "back": "# 个\n\n**gè**\n\n**General measure word**\n\nChinese puts a measure word between a number and a noun: number + 个 + noun. 个 is the most common one, used for people and many things. Animals use 只 instead. In 这个 and 那个 it is said lightly: ge.\n\n**Example:** 他是一个好人。 — *Tā shì yí gè hǎo rén.* — He is a good person.\n\n**New characters in this sentence:**\n\n- 他 (tā) = he\n- 是 (shì) = to be\n- [一](card:yi) (yí) = one (yí before a 4th tone)\n- 好 (hǎo) = good\n- 人 (rén) = person",
+      "difficulty": "medium",
+      "nickname": "ge",
+      "hint": "Number + 个 + noun: 一个人 = one person. Animals take 只 instead"
+    },
+    {
+      "front": "也",
+      "back": "# 也\n\n**yě**\n\n**Also / too**\n\nPut 也 right before the verb or adjective, never at the end like English 'too'. 我也是 = me too.\n\n**Example:** 妈妈很好，爸爸也很好。 — *Mā ma hěn hǎo, bà ba yě hěn hǎo.* — Mom is well, and Dad is well too.\n\n**New characters in this sentence:**\n\n- 妈妈 (mā ma) = mom\n- 很 (hěn) = very\n- 好 (hǎo) = good / well\n- [爸](card:dad) (bà) = dad (爸爸)",
+      "difficulty": "easy",
+      "nickname": "ye",
+      "hint": "也 sits before the verb: 我也去 (I'm going too), never 我去也"
+    },
+    {
+      "front": "都",
+      "back": "# 都\n\n**dōu**\n\n**All / both**\n\nSays everyone in the group does it. Order: who + 都 + verb. 都 always comes after the people it talks about.\n\n**Example:** 我们都爱小狗。 — *Wǒ men dōu ài xiǎo gǒu.* — We all love puppies.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I\n- [们](card:men) (men) = plural marker (我们 = we)\n- 爱 (ài) = to love\n- 小狗 (xiǎo gǒu) = puppy",
+      "difficulty": "medium",
+      "nickname": "dou",
+      "hint": "Who first, then 都, then the verb: 我们都去. Never 都我们去"
+    },
+    {
+      "front": "和",
+      "back": "# 和\n\n**hé**\n\n**And / with**\n\nJoins two nouns: 你和我 = you and me. It cannot join two sentences, so don't use it for 'and then'.\n\n**Example:** 爸爸和妈妈都很好。 — *Bà ba hé mā ma dōu hěn hǎo.* — Dad and Mom are both well.\n\n**New characters in this sentence:**\n\n- [爸](card:dad) (bà) = dad (爸爸)\n- 妈妈 (mā ma) = mom\n- [都](card:dou) (dōu) = both / all\n- 很 (hěn) = very\n- 好 (hǎo) = good / well",
+      "difficulty": "medium",
+      "nickname": "and",
+      "hint": "和 joins nouns only: 爸爸和妈妈. It can't join two sentences"
+    },
+    {
+      "front": "在",
+      "back": "# 在\n\n**zài**\n\n**At / in (to be somewhere)**\n\nSays where someone or something is. Pattern: person + 在 + place. Use 在, not 是, for location. Later you'll see 在 + verb = doing it right now.\n\n**Example:** 妈妈在家。 — *Mā ma zài jiā.* — Mom is at home.\n\n**New characters in this sentence:**\n\n- 妈妈 (mā ma) = mom\n- [家](card:jia) (jiā) = home",
+      "difficulty": "medium",
+      "nickname": "zai",
+      "hint": "Where? Use 在: 我在家 (I'm at home). 我是家 would mean 'I am a home'!"
+    },
+    {
+      "front": "来",
+      "back": "# 来\n\n**lái**\n\n**To come**\n\nMoves toward the speaker. It's the partner of 去 (go away). Pattern: 来 + place.\n\n**Example:** 你来我家吗？ — *Nǐ lái wǒ jiā ma?* — Are you coming to my home?\n\n**New characters in this sentence:**\n\n- 你 (nǐ) = you\n- 我 (wǒ) = I / my\n- [家](card:jia) (jiā) = home\n- 吗 (ma) = yes/no question particle",
+      "difficulty": "easy",
+      "nickname": "lai",
+      "hint": "Come here = 来. Go there = 去"
+    },
+    {
+      "front": "看",
+      "back": "# 看\n\n**kàn**\n\n**To look / watch / see**\n\nTop is a hand (a form of 手), bottom is 目 (eye): a hand shading your eyes to look far. 看书 = read a book. 去看 + person = go see someone.\n\n**Example:** 我们去看爸爸。 — *Wǒ men qù kàn bà ba.* — We are going to see Dad.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I\n- [们](card:men) (men) = plural marker (我们 = we)\n- 去 (qù) = to go\n- [爸](card:dad) (bà) = dad (爸爸)",
+      "difficulty": "easy",
+      "nickname": "kan",
+      "hint": "A hand (手) over an eye (目), shading it to look far away"
+    },
+    {
+      "front": "说",
+      "back": "# 说\n\n**shuō**\n\n**To say / speak**\n\nLeft 讠 is the speech radical. Pattern: person + 说 + what they said. 说中文 = speak Chinese.\n\n**Example:** 她说她不去。 — *Tā shuō tā bú qù.* — She says she isn't going.\n\n**New characters in this sentence:**\n\n- [她](card:she) (tā) = she\n- 不 (bú) = not (bú before a 4th tone)\n- 去 (qù) = to go",
+      "difficulty": "easy",
+      "nickname": "shuo",
+      "hint": "讠 = speech radical: words come out when you 说"
+    },
+    {
+      "front": "想",
+      "back": "# 想\n\n**xiǎng**\n\n**To want to / think / miss**\n\n想 + verb = would like to: 我想吃 = I'd like to eat. 想 + person = miss them: 我想妈妈 = I miss Mom. Bottom 心 = heart.\n\n**Example:** 我想去你家。 — *Wǒ xiǎng qù nǐ jiā.* — I want to go to your home.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I\n- 去 (qù) = to go\n- 你 (nǐ) = you / your\n- [家](card:jia) (jiā) = home",
+      "difficulty": "medium",
+      "nickname": "xiang",
+      "hint": "心 (heart) on the bottom: you think of and miss people with your heart"
+    },
+    {
+      "front": "要",
+      "back": "# 要\n\n**yào**\n\n**To want**\n\nMore direct than [想](card:xiang). 要 + thing = I want it: 我要水 = I want water. 要 + verb = want to / going to.\n\n**Example:** 你要一个吗？ — *Nǐ yào yí gè ma?* — Do you want one?\n\n**New characters in this sentence:**\n\n- 你 (nǐ) = you\n- [一](card:yi) (yí) = one\n- [个](card:ge) (gè) = general measure word (一个 = one of them)\n- 吗 (ma) = yes/no question particle",
+      "difficulty": "medium",
+      "nickname": "yao",
+      "hint": "要 is direct (我要水 = I want water). 想 is softer (I'd like to)"
+    },
+    {
+      "front": "没",
+      "back": "# 没\n\n**méi**\n\n**Not (have)**\n\nThe 'no' for 有: 没有 = don't have / there isn't. Never say 不有. 没 + verb also means didn't: 我没吃 = I didn't eat.\n\n**Example:** 我没有猫。 — *Wǒ méi yǒu māo.* — I don't have a cat.\n\n**New characters in this sentence:**\n\n- 我 (wǒ) = I\n- 有 (yǒu) = to have\n- [猫](card:mao) (māo) = cat",
+      "difficulty": "medium",
+      "nickname": "mei",
+      "hint": "有 takes 没 (我没有). Most other verbs take 不 (我不去)"
+    },
+    {
+      "front": "了",
+      "back": "# 了\n\n**le**\n\n**Done / something changed**\n\nAfter a verb, 了 shows the action is done: 我吃了 = I ate. At the end of a sentence, it shows something new has happened.\n\n**Example:** 爸爸来了！ — *Bà ba lái le!* — Dad's here! / Dad has come!\n\n**New characters in this sentence:**\n\n- [爸](card:dad) (bà) = dad (爸爸)\n- [来](card:lai) (lái) = to come",
+      "difficulty": "medium",
+      "nickname": "le",
+      "hint": "了 marks a change: 来了 = has come, 吃了 = has eaten"
+    }
+  ]
+}

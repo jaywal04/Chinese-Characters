@@ -1,0 +1,148 @@
+{
+  "type": "flashcard",
+  "version": 1,
+  "exported_at": "2026-12-19T12:44:15.463Z",
+  "deck_name": "Mandarin_First_Grade_Sentence_Builders_20",
+  "cards": [
+    {
+      "front": "我",
+      "back": "# 我\n\n**wǒ**\n\n**I / me**\n\nStarter pronoun. Pattern: 我 + 是 + noun = \"I am a \\__\\_\".\n\n**Example:** 我是学生。 — *Wǒ shì xué shēng.* — I am a student.\n\n**New characters in this sentence:**\n\n- [是](card:shi) (shì) = to be\n- 学生 (xué shēng) = student",
+      "difficulty": "easy",
+      "nickname": "wo",
+      "hint": "Looks like a hand holding a spear: 我 is the 'self' that defends itself"
+    },
+    {
+      "front": "你",
+      "back": "# 你\n\n**nǐ**\n\n**You (singular)**\n\nAdd 们 (men) later to make \"you all\". Left side 亻 = person radical.\n\n**Example:** 你好吗？ — *Nǐ hǎo ma?* — How are you?\n\n**New characters in this sentence:**\n\n- [好](card:hao) (hǎo) = good\n- [吗](card:ma) (ma) = yes/no question particle",
+      "difficulty": "easy",
+      "nickname": "ni",
+      "hint": "亻(person) + 尔: it's about a person, the one you're talking to"
+    },
+    {
+      "front": "他",
+      "back": "# 他\n\n**tā**\n\n**He / him**\n\nSame sound as 她 (she) and 它 (it). Only the left radical changes: 亻 person, 女 woman.\n\n**Example:** 他是我的朋友。 — *Tā shì wǒ de péng yǒu.* — He is my friend.\n\n**New characters in this sentence:**\n\n- [是](card:shi) (shì) = to be\n- [我](card:wo) (wǒ) = I / my\n- [的](card:de) (de) = 's (possessive)\n- 朋友 (péng yǒu) = friend",
+      "difficulty": "easy",
+      "nickname": "ta",
+      "hint": "他 = 亻(person) + 也. All three tā's sound identical"
+    },
+    {
+      "front": "是",
+      "back": "# 是\n\n**shì**\n\n**To be (am / is / are)**\n\nPattern: A 是 B. Joins two nouns. Do NOT use it before adjectives (see 很).\n\n**Example:** 他是老师。 — *Tā shì lǎo shī.* — He is a teacher.\n\n**New characters in this sentence:**\n\n- [他](card:ta) (tā) = he\n- 老师 (lǎo shī) = teacher",
+      "difficulty": "easy",
+      "nickname": "shi",
+      "hint": "Only links noun + noun: 我是人, but NOT 我是好"
+    },
+    {
+      "front": "不",
+      "back": "# 不\n\n**bù**\n\n**Not / no**\n\nPut directly before the verb or adjective. Before a 4th-tone word it is spoken as bú.\n\n**Example:** 我不是学生。 — *Wǒ bú shì xué shēng.* — I am not a student.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- [是](card:shi) (shì) = to be\n- 学生 (xué shēng) = student",
+      "difficulty": "easy",
+      "nickname": "bu",
+      "hint": "不 + 是 sounds like bú shì (tone change), but the character stays 不"
+    },
+    {
+      "front": "好",
+      "back": "# 好\n\n**hǎo**\n\n**Good / well / OK**\n\n女 (woman) + 子 (child) = good. Also means \"OK\" when used alone.\n\n**Example:** 他很好。 — *Tā hěn hǎo.* — He is very good / He is doing well.\n\n**New characters in this sentence:**\n\n- [他](card:ta) (tā) = he\n- [很](card:hen) (hěn) = very",
+      "difficulty": "easy",
+      "nickname": "hao",
+      "hint": "女 + 子 = a mother with her child = good"
+    },
+    {
+      "front": "吗",
+      "back": "# 吗\n\n**ma**\n\n**Yes/no question particle**\n\nStick 吗 on the end of a statement to make a yes/no question. No word-order change. Don't mix it up with [妈](card:mom) (mom): 吗 has 口 (mouth), 妈 has 女 (woman).\n\n**Example:** 你是学生吗？ — *Nǐ shì xué shēng ma?* — Are you a student?\n\n**New characters in this sentence:**\n\n- [你](card:ni) (nǐ) = you\n- [是](card:shi) (shì) = to be\n- 学生 (xué shēng) = student",
+      "difficulty": "easy",
+      "nickname": "ma",
+      "hint": "口 (mouth) = a spoken question. Mom (妈) has 女 instead"
+    },
+    {
+      "front": "有",
+      "back": "# 有\n\n**yǒu**\n\n**To have / there is**\n\nPattern: 我有 + (number + measure word) + noun. Negate with 没, not 不.\n\n**Example:** 我有一只狗。 — *Wǒ yǒu yì zhī gǒu.* — I have a dog.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- 一 (yī) = one (said yì here)\n- 只 (zhī) = measure word for animals\n- [狗](card:gou) (gǒu) = dog",
+      "difficulty": "medium",
+      "nickname": "you",
+      "hint": "有 means have, so its negative is 没有, not 不有"
+    },
+    {
+      "front": "的",
+      "back": "# 的\n\n**de**\n\n**Possessive particle ('s)**\n\nLinks owner to thing: 我的 = my, 他的 = his. Also links descriptions to nouns. It's the most common character in Chinese.\n\n**Example:** 这是我的水。 — *Zhè shì wǒ de shuǐ.* — This is my water.\n\n**New characters in this sentence:**\n\n- 这 (zhè) = this\n- [是](card:shi) (shì) = to be\n- [我](card:wo) (wǒ) = I / my\n- [水](card:shui) (shuǐ) = water",
+      "difficulty": "medium",
+      "nickname": "de",
+      "hint": "Think of 的 as the 's in \"Mom's\": 妈妈的 = Mom's"
+    },
+    {
+      "front": "人",
+      "back": "# 人\n\n**rén**\n\n**Person / people**\n\nLooks like a person walking. It's also a radical (亻) inside many characters, like 你 and 他. Add it after a country name: 中国人 = Chinese person.\n\n**Example:** 他是好人。 — *Tā shì hǎo rén.* — He is a good person.\n\n**New characters in this sentence:**\n\n- [他](card:ta) (tā) = he\n- [是](card:shi) (shì) = to be\n- [好](card:hao) (hǎo) = good",
+      "difficulty": "easy",
+      "nickname": "ren",
+      "hint": "Two legs walking: 人 is a person"
+    },
+    {
+      "front": "大",
+      "back": "# 大\n\n**dà**\n\n**Big / large**\n\nOpposite of [小](card:xiao). Pattern: noun + 很 + adjective.\n\n**Example:** 我的狗很大。 — *Wǒ de gǒu hěn dà.* — My dog is big.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I / my\n- [的](card:de) (de) = 's (possessive)\n- [狗](card:gou) (gǒu) = dog\n- [很](card:hen) (hěn) = very",
+      "difficulty": "easy",
+      "nickname": "da",
+      "hint": "A person (人) stretching arms wide: 大 is big"
+    },
+    {
+      "front": "小",
+      "back": "# 小\n\n**xiǎo**\n\n**Small / little**\n\nOpposite of 大. Also a friendly prefix for younger people, like 小明. 小狗 = puppy.\n\n**Example:** 他有一只小狗。 — *Tā yǒu yì zhī xiǎo gǒu.* — He has a little dog.\n\n**New characters in this sentence:**\n\n- [他](card:ta) (tā) = he\n- [有](card:you) (yǒu) = to have\n- 一 (yī) = one (said yì here)\n- 只 (zhī) = measure word for animals\n- [狗](card:gou) (gǒu) = dog",
+      "difficulty": "easy",
+      "nickname": "xiao",
+      "hint": "Three small dots = small bits. Compare with 大 (big)"
+    },
+    {
+      "front": "很",
+      "back": "# 很\n\n**hěn**\n\n**Very**\n\nThe key sentence-builder. Chinese adjectives need 很 (not 是) in plain statements: 我很好, not 我是好. Often it just links, with no strong \"very\".\n\n**Example:** 我很好。 — *Wǒ hěn hǎo.* — I am (very) well.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- [好](card:hao) (hǎo) = good",
+      "difficulty": "medium",
+      "nickname": "hen",
+      "hint": "Adjective sentences use 很, never 是: 我很好"
+    },
+    {
+      "front": "爱",
+      "back": "# 爱\n\n**ài**\n\n**To love**\n\nVerb: put it between subject and object. 爱 can also mean \"to like doing\": 爱吃 = love to eat.\n\n**Example:** 我爱妈妈。 — *Wǒ ài mā ma.* — I love Mom.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- [妈](card:mom) (mā) = mom",
+      "difficulty": "medium",
+      "nickname": "ai",
+      "hint": "A hand reaching over a heart in the middle (心 was inside the old form)"
+    },
+    {
+      "front": "妈",
+      "back": "# 妈\n\n**mā**\n\n**Mom / mother**\n\nUsually doubled: 妈妈. Left 女 = female. Don't confuse with [吗](card:ma), the question particle.\n\n**Example:** 妈妈爱我。 — *Mā ma ài wǒ.* — Mom loves me.\n\n**New characters in this sentence:**\n\n- [爱](card:ai) (ài) = to love\n- [我](card:wo) (wǒ) = me",
+      "difficulty": "easy",
+      "nickname": "mom",
+      "hint": "女 = female on the left. 马 on the right is just the sound"
+    },
+    {
+      "front": "吃",
+      "back": "# 吃\n\n**chī**\n\n**To eat**\n\n口 (mouth) on the left shows it's a mouth action. Pattern: 吃 + food. 吃饭 = to eat a meal.\n\n**Example:** 你吃吗？ — *Nǐ chī ma?* — Are you eating? / Will you eat?\n\n**New characters in this sentence:**\n\n- [你](card:ni) (nǐ) = you\n- [吗](card:ma) (ma) = question particle",
+      "difficulty": "easy",
+      "nickname": "chi",
+      "hint": "口 (mouth) + 乞. Eating uses the mouth"
+    },
+    {
+      "front": "喝",
+      "back": "# 喝\n\n**hē**\n\n**To drink**\n\nSame 口 (mouth) radical as 吃. Pattern: 喝 + drink. 喝水 = drink water.\n\n**Example:** 你喝水吗？ — *Nǐ hē shuǐ ma?* — Do you drink water?\n\n**New characters in this sentence:**\n\n- [你](card:ni) (nǐ) = you\n- [水](card:shui) (shuǐ) = water\n- [吗](card:ma) (ma) = question particle",
+      "difficulty": "easy",
+      "nickname": "he",
+      "hint": "口 radical again: eat (吃) and drink (喝) both use the mouth"
+    },
+    {
+      "front": "水",
+      "back": "# 水\n\n**shuǐ**\n\n**Water**\n\nLooks like a stream with drops. Also appears as 氵 on the left of characters about liquids. 水果 = fruit.\n\n**Example:** 他不喝水。 — *Tā bù hē shuǐ.* — He doesn't drink water.\n\n**New characters in this sentence:**\n\n- [他](card:ta) (tā) = he\n- [不](card:bu) (bù) = not\n- [喝](card:he) (hē) = to drink",
+      "difficulty": "easy",
+      "nickname": "shui",
+      "hint": "A flowing stream with splashes"
+    },
+    {
+      "front": "狗",
+      "back": "# 狗\n\n**gǒu**\n\n**Dog**\n\nLeft 犭 is the animal radical. 小狗 = puppy. Animals use the measure word 只.\n\n**Example:** 我爱小狗。 — *Wǒ ài xiǎo gǒu.* — I love puppies.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- [爱](card:ai) (ài) = to love\n- [小](card:xiao) (xiǎo) = small",
+      "difficulty": "easy",
+      "nickname": "gou",
+      "hint": "犭 = animal radical, so it's an animal word"
+    },
+    {
+      "front": "去",
+      "back": "# 去\n\n**qù**\n\n**To go**\n\nMoves away from the speaker. Pair with 来 (lái = come). Pattern: 去 + place.\n\n**Example:** 我去学校。 — *Wǒ qù xué xiào.* — I go to school.\n\n**New characters in this sentence:**\n\n- [我](card:wo) (wǒ) = I\n- 学校 (xué xiào) = school",
+      "difficulty": "easy",
+      "nickname": "qu",
+      "hint": "去 = go (away). 来 = come (toward me)"
+    }
+  ]
+}
