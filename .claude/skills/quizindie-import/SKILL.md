@@ -1,4 +1,16 @@
-# QuizIndie Import style Guide
+---
+name: quizindie-import
+description: >-
+  How to write QuizIndie import files: the exact JSON format for quizzes
+  (multiple choice, true/false, fill-in-the-blank, select-all) and flashcard
+  decks, with character limits, supported Markdown, card-to-card links and
+  per-session plan caps. Use this whenever the user asks for a quiz, flashcards,
+  a deck or study cards to import into QuizIndie, or asks to create or edit a
+  deck JSON in this repo (such as a new Mandarin Sentence Builder deck or the
+  50 Essential Characters deck), even if QuizIndie is not named.
+---
+
+# QuizIndie Import Style Guide
 
 This is a document on how to properly format and style quiz or flashcard in a single JSON file. Be sure to follow the user's request while following these guides to properly structure the JSON file.
 
